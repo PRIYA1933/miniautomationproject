@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Alert Suite">
+    <test name="Alert Test Cases">
+        <classes>
+            <class name="org.example.TC001_SearchDellLaptop"/>
+            <class name="org.example.TC002_SearchMotorola5G"/>
+            <class name="org.example.TC03_Add2LaptopValidateCartTotal"/>
+            <class name="org.example.TC04_Add2MobileValidateCartTotal"/>
+        </classes>
+    </test>
+</suite>
